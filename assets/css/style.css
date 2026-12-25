@@ -261,6 +261,15 @@ details.collapse > .bib { margin-top: 1.8rem; }
 .bib-item .inv-detail dt { color: var(--theme); font-weight: 700; font-size: .82rem; white-space: nowrap; }
 .bib-item .inv-detail dd { margin: 0; }
 
+/* ---- formal notice box (applicant notice on the contact page) ---- */
+.notice { margin-top: 1.6rem; padding: 1.1rem 1.3rem 1.2rem; border: 1px solid var(--border); border-left: 4px solid var(--theme); border-radius: 6px; background: var(--theme-soft); font-size: .92rem; scroll-margin-top: 110px; }
+.notice + .notice { margin-top: 1rem; }
+.notice h3 { font-size: 1.05rem; font-weight: 700; margin: 0 0 .3rem; color: var(--theme-ink); }
+.notice h4 { font-size: .93rem; font-weight: 700; margin: .95rem 0 .25rem; color: var(--text); }
+.notice p { margin: 0; }
+.notice ul { margin: .25rem 0 0; padding-left: 1.25rem; list-style: disc; }
+.notice li { margin-top: .15rem; }
+
 /* ---- collaborations (logo grid) ---- */
 .collab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 1rem; margin-top: 1.2rem; }
 .collab { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .35rem; min-height: 128px; padding: 1.2rem 1rem; border: 1px solid var(--border); border-radius: 10px; background: #fff; text-align: center; overflow: hidden; }
